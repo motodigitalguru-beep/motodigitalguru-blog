@@ -90,4 +90,4 @@ src/
 - Out-of-Scope: paid newsletters, courses, comments other than Giscus. Keep it lean.
 - Posts auto-listed by `publishedAt` desc; `draft: true` filters out.
 - RSS at `/rss.xml`. Sitemap will be added back later (Astro 4 sitemap plugin currently has a known crash; not blocking).
-- Impressum / Datenschutz mirror the De Boumanjal Consulting GmbH details — same legal entity behind flow-code-labs.io.
+- Impressum / Datenschutz: brand-only "motodigitalguru", c/o address Münster (same pattern as the other own brands).
